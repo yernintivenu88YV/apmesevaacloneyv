@@ -1,0 +1,6 @@
+{
+  "name": "AP MeeSeva - Digital Citizen Services & Welfare Portal",
+  "description": "Inclusive, multilingual, and voice-assisted Andhra Pradesh Government MeeSeva portal for public services, certificates, and welfare schemes.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
